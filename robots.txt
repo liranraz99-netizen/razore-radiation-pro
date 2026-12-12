@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/sitemap.xml
