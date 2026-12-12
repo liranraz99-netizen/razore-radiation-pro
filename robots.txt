@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/sitemap.xml
+Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/video-sitemap.xml
+Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/image-sitemap.xml
