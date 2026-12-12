@@ -34,21 +34,21 @@
     "name": "דוח קרינה להיתר בנייה: מה בודקים לפי הנחיות המשרד להגנת הסביבה",
     "description": "איזה דוח קרינה נדרש בהיתר בנייה, על אילו נהלים של המשרד להגנת הסביבה הוא נשען, ומה ההנחיות לחדרי שנאים.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/building-permit-radiation-report-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/building-permit-radiation-report-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/building-permit-radiation-report-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/building-permit-radiation-report-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M33S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/building-permit-radiation-report.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/building-permit-radiation-report.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נכיר את הנהלים וההנחיות של המשרד להגנת הסביבה. נעבור על עקרונות המדיניות, על הנהלים העיקריים, על ההנחיות התכנוניות ועל הדרך שבה משתמשים בהם. המדיניות נשענת על כמה עקרונות: עמידה בתנאי הפעלה מרביים, זהירות מונעת, הבחנה לפי סוג שהייה, והגנה מיוחדת על מוסדות חינוך. באתר המשרד יש נהלים לתדר נמוך, לתדרי רדיו, למוסדות חינוך, לכבלים זולגים ולהיתרים לסוג. בודקים תמיד את המהדורה העדכנית. נוהל התדר הנמוך קובע סריקה בגובה שלושים סנטימטרים, מדידה עד מטר, מרחק מקירות, והוספת נקודות עד שהשדה יורד מתחת לשני מיליגאוס. כשלא מודדים בעומס מרבי, מנרמלים. בקווי מתח עליון לפי נתוני הזרם, ובמתח גבוה ונמוך לפי מקדם מנומק. ההנחיות לחדרי שנאים: מיקום מרוחק, לוח מתח נמוך בניצב לקיר משותף, וארבעה מטרים סביב החדר בלי שהייה ממושכת. היתר לסוג חל על מתקנים רבים עם תצורה זהה. היועץ בודק שהמתקן בשטח באמת תואם את מה שאושר. נוהל אינו חוק, אבל הוא מחייב את מי שפועל מכוח היתר. ודוח שמראה חריגה נשלח למשרד. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -56,50 +56,50 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 14,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "עקרונות המדיניות",
       "startOffset": 14,
       "endOffset": 26,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=14"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=14"
      },
      {
       "@type": "Clip",
       "name": "נהלי המשרד להגנת הסביבה",
       "startOffset": 26,
       "endOffset": 37,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=26"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=26"
      },
      {
       "@type": "Clip",
       "name": "נוהל התדר הנמוך",
       "startOffset": 37,
       "endOffset": 59,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=37"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=37"
      },
      {
       "@type": "Clip",
       "name": "הנחיות לחדרי שנאים",
       "startOffset": 59,
       "endOffset": 70,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=59"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=59"
      },
      {
       "@type": "Clip",
       "name": "היתר לסוג ומעמד הנוהל",
       "startOffset": 70,
       "endOffset": 93,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/building-permit-radiation-report.html?t=70"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/building-permit-radiation-report.html?t=70"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-licensing-flow-taba-permit-form4-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-licensing-flow-taba-permit-form4-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-licensing-flow-taba-permit-form4-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-licensing-flow-taba-permit-form4-1600.webp",
     "name": "מסמכי הקרינה בכל שלב ברישוי, מהתוכנית ועד האכלוס",
     "caption": "מסמכי הקרינה בכל שלב ברישוי, מהתוכנית ועד האכלוס.",
     "description": "תרשים זרימה: תב״ע עם נספח קרינה, היתר בנייה עם חוות דעת קרינה, ביצוע עם פיקוח על המיגון, וטופס 4 עם מדידה ודוח",
@@ -113,8 +113,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -125,21 +125,21 @@
     "name": "קרינה מחדר שנאים: מאיפה מגיע השדה המגנטי ומה בודקים",
     "description": "מקורות השדה המגנטי בחדר שנאים ובתשתית החשמל בבניין, סדר העדיפויות של חברת החשמל למיקום החדר, הארקה, עומס ועקרון הזהירות המונעת.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M11S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html",
     "inLanguage": "he",
     "transcript": "לכל מקור יש חתימה. קו עילי משפיע למרחק גדול. כבל תת קרקעי חזק מעליו ונחלש מהר בצדדים. ומכשיר ביתי נחלש תוך עשרות סנטימטרים. בחדר שנאים, המקור העיקרי הוא לעתים קרובות לוח המתח הנמוך והכבלים שיוצאים ממנו, ולא השנאי עצמו. חברת החשמל קבעה סדר עדיפויות: ביתן נפרד ומרוחק, אחר כך ביתן צמוד, ורק בסוף חדר בתוך המבנה, בלי קירות משותפים עם חדרים מאוכלסים. בתוך הבניין, ארונות אבטחה וכבלי הזנה לא יותקנו מתחת לחדרי מגורים. ושימו לב להארקה: זרם שחוזר דרך הצנרת יוצר שדה לא מקוזז. השדה תלוי בזרם, והזרם משתנה עם השעה והעונה. לכן מודדים בעומס מרבי או מנרמלים את התוצאה. עקרון הזהירות המונעת מעוגן בחוק. בפועל, זה אומר לחפש קודם חלופה תכנונית שמרחיקה את המקור, ורק אחר כך לחשוב על מיגון. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -147,50 +147,50 @@
       "name": "חתימה של כל מקור",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מה בתוך חדר השנאים",
       "startOffset": 12,
       "endOffset": 21,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "סדר העדיפויות למיקום",
       "startOffset": 21,
       "endOffset": 33,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=21"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=21"
      },
      {
       "@type": "Clip",
       "name": "תשתיות בתוך הבניין והארקה",
       "startOffset": 33,
       "endOffset": 45,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=33"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=33"
      },
      {
       "@type": "Clip",
       "name": "עומס ונרמול",
       "startOffset": 45,
       "endOffset": 55,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=45"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=45"
      },
      {
       "@type": "Clip",
       "name": "זהירות מונעת",
       "startOffset": 55,
       "endOffset": 71,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=55"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=55"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-vs-distance-from-transformer-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-vs-distance-from-transformer-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-vs-distance-from-transformer-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-vs-distance-from-transformer-1600.webp",
     "name": "השדה המגנטי חזק סמוך למקור ונחלש במהירות עם המרחק",
     "caption": "השדה המגנטי חזק סמוך למקור ונחלש במהירות עם המרחק. איור עקרוני, ללא קנה מידה.",
     "description": "גרף עקרוני: עוצמת השדה המגנטי יורדת במהירות ככל שמתרחקים מחדר שנאים, ומתחת לקו ערך הייחוס של המשרד להגנת הסביבה",
@@ -204,15 +204,15 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/transformer-room-interior-illustration-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/transformer-room-interior-illustration-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/transformer-room-interior-illustration-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/transformer-room-interior-illustration-1600.webp",
     "name": "חדר שנאים טיפוסי",
     "caption": "חדר שנאים טיפוסי. המקור העיקרי לשדה הוא לעיתים קרובות לוח המתח הנמוך והכבלים שיוצאים ממנו.",
     "description": "איור של חדר שנאים בבניין מגורים: שנאי חלוקה, לוח מתח נמוך ותעלות כבלים לאורך התקרה",
@@ -226,8 +226,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -238,21 +238,21 @@
     "name": "קרינה מחדר שנאים: מאיפה מגיע השדה המגנטי ומה בודקים",
     "description": "מקורות השדה המגנטי בחדר שנאים ובתשתית החשמל בבניין, סדר העדיפויות של חברת החשמל למיקום החדר, הארקה, עומס ועקרון הזהירות המונעת.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M11S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/transformer-room-radiation.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/transformer-room-radiation.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html",
     "inLanguage": "he",
     "transcript": "לכל מקור יש חתימה. קו עילי משפיע למרחק גדול. כבל תת קרקעי חזק מעליו ונחלש מהר בצדדים. ומכשיר ביתי נחלש תוך עשרות סנטימטרים. בחדר שנאים, המקור העיקרי הוא לעתים קרובות לוח המתח הנמוך והכבלים שיוצאים ממנו, ולא השנאי עצמו. חברת החשמל קבעה סדר עדיפויות: ביתן נפרד ומרוחק, אחר כך ביתן צמוד, ורק בסוף חדר בתוך המבנה, בלי קירות משותפים עם חדרים מאוכלסים. בתוך הבניין, ארונות אבטחה וכבלי הזנה לא יותקנו מתחת לחדרי מגורים. ושימו לב להארקה: זרם שחוזר דרך הצנרת יוצר שדה לא מקוזז. השדה תלוי בזרם, והזרם משתנה עם השעה והעונה. לכן מודדים בעומס מרבי או מנרמלים את התוצאה. עקרון הזהירות המונעת מעוגן בחוק. בפועל, זה אומר לחפש קודם חלופה תכנונית שמרחיקה את המקור, ורק אחר כך לחשוב על מיגון. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -260,50 +260,50 @@
       "name": "חתימה של כל מקור",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מה בתוך חדר השנאים",
       "startOffset": 12,
       "endOffset": 21,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "סדר העדיפויות למיקום",
       "startOffset": 21,
       "endOffset": 33,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=21"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=21"
      },
      {
       "@type": "Clip",
       "name": "תשתיות בתוך הבניין והארקה",
       "startOffset": 33,
       "endOffset": 45,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=33"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=33"
      },
      {
       "@type": "Clip",
       "name": "עומס ונרמול",
       "startOffset": 45,
       "endOffset": 55,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=45"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=45"
      },
      {
       "@type": "Clip",
       "name": "זהירות מונעת",
       "startOffset": 55,
       "endOffset": 71,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/transformer-room-radiation.html?t=55"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/transformer-room-radiation.html?t=55"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/building-section-transformer-room-occupied-zones-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/building-section-transformer-room-occupied-zones-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/building-section-transformer-room-occupied-zones-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/building-section-transformer-room-occupied-zones-1600.webp",
     "name": "האזורים הסמוכים לחדר השנאים נבדקים בתכנון ובמדידה לפני טופס 4",
     "caption": "האזורים הסמוכים לחדר השנאים נבדקים בתכנון ובמדידה לפני טופס 4. המרחקים נקבעים לפי ההנחיות.",
     "description": "חתך בניין: חדר שנאים בקומת הקרקע, חדר סמוך ודירה מעליו מסומנים כאזורים לבדיקה, ומעליהם דירות מגורים",
@@ -317,8 +317,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -329,21 +329,21 @@
     "name": "נספח קרינה לתב״ע: איך כותבים פרק קרינה במסמך סביבתי",
     "description": "סוגי המסמכים הסביבתיים, המבנה המומלץ של פרק קרינה, קווי שדה על התשריט וניסוח הוראות תוכנית שאפשר לבצע.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M29S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נלמד לכתוב פרק קרינה בתסקיר ובמסמך סביבתי, שם ההמלצות שלנו הופכות להוראות תוכנית. נכיר את סוגי המסמכים, את המבנה של פרק טוב, את ניסוח ההוראות, ואת העבודה מול מערכת התכנון. יש תסקיר השפעה על הסביבה, יש נספח או חוות דעת סביבתית, ויש בחינה סביבתית בשלב הרישוי. לכל אחד הנחיות משלו, ותמיד קוראים אותן לפני שכותבים. מסמך תכנוני מתאר עתיד, ולכן החישוב הוא הכלי המרכזי. המדידה מתארת את המצב הקיים ומכיילת את המודל. המבנה המומלץ: מסגרת נורמטיבית, מצב קיים, מקורות מתוכננים, שיטה, תוצאות, השוואה לקריטריונים, אמצעים, הוראות ומגבלות. התוצאה החשובה ביותר היא קו שדה על התשריט. שניים או שלושה קווים, מקרא ברור, ונקודות המדידה מסומנות. הוראת תוכנית צריכה להיות מדידה, מבוססת, וגמישה במקום הנכון. למשל, קו בניין למגורים, אלא אם תוצג חוות דעת שמראה עמידה בהנחיות. אחרי ההגשה מגיעות הערות. עונים בטבלה מסודרת, עם הפניה מדויקת לסעיף שהשתנה, ובלי מגננה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -351,57 +351,57 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 17,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "סוגי המסמכים",
       "startOffset": 17,
       "endOffset": 30,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=17"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=17"
      },
      {
       "@type": "Clip",
       "name": "חישוב מול מדידה",
       "startOffset": 30,
       "endOffset": 39,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=30"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=30"
      },
      {
       "@type": "Clip",
       "name": "מבנה הפרק",
       "startOffset": 39,
       "endOffset": 54,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=39"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=39"
      },
      {
       "@type": "Clip",
       "name": "קו שדה על התשריט",
       "startOffset": 54,
       "endOffset": 63,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=54"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=54"
      },
      {
       "@type": "Clip",
       "name": "ניסוח הוראות תוכנית",
       "startOffset": 63,
       "endOffset": 75,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=63"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=63"
      },
      {
       "@type": "Clip",
       "name": "מענה להערות",
       "startOffset": 75,
       "endOffset": 88,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=75"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=75"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/taba-radiation-chapter-structure-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/taba-radiation-chapter-structure-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/taba-radiation-chapter-structure-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/taba-radiation-chapter-structure-1600.webp",
     "name": "המבנה המומלץ של פרק קרינה במסמך סביבתי לתוכנית",
     "caption": "המבנה המומלץ של פרק קרינה במסמך סביבתי לתוכנית.",
     "description": "תשעת חלקי פרק הקרינה בנספח סביבתי לתב״ע, ממסגרת נורמטיבית ומצב קיים ועד הוראות תוכנית ומגבלות",
@@ -415,8 +415,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -427,21 +427,21 @@
     "name": "נספח קרינה לתב״ע: איך כותבים פרק קרינה במסמך סביבתי",
     "description": "סוגי המסמכים הסביבתיים, המבנה המומלץ של פרק קרינה, קווי שדה על התשריט וניסוח הוראות תוכנית שאפשר לבצע.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M29S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/taba-radiation-annex.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/taba-radiation-annex.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נלמד לכתוב פרק קרינה בתסקיר ובמסמך סביבתי, שם ההמלצות שלנו הופכות להוראות תוכנית. נכיר את סוגי המסמכים, את המבנה של פרק טוב, את ניסוח ההוראות, ואת העבודה מול מערכת התכנון. יש תסקיר השפעה על הסביבה, יש נספח או חוות דעת סביבתית, ויש בחינה סביבתית בשלב הרישוי. לכל אחד הנחיות משלו, ותמיד קוראים אותן לפני שכותבים. מסמך תכנוני מתאר עתיד, ולכן החישוב הוא הכלי המרכזי. המדידה מתארת את המצב הקיים ומכיילת את המודל. המבנה המומלץ: מסגרת נורמטיבית, מצב קיים, מקורות מתוכננים, שיטה, תוצאות, השוואה לקריטריונים, אמצעים, הוראות ומגבלות. התוצאה החשובה ביותר היא קו שדה על התשריט. שניים או שלושה קווים, מקרא ברור, ונקודות המדידה מסומנות. הוראת תוכנית צריכה להיות מדידה, מבוססת, וגמישה במקום הנכון. למשל, קו בניין למגורים, אלא אם תוצג חוות דעת שמראה עמידה בהנחיות. אחרי ההגשה מגיעות הערות. עונים בטבלה מסודרת, עם הפניה מדויקת לסעיף שהשתנה, ובלי מגננה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -449,49 +449,49 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 17,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "סוגי המסמכים",
       "startOffset": 17,
       "endOffset": 30,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=17"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=17"
      },
      {
       "@type": "Clip",
       "name": "חישוב מול מדידה",
       "startOffset": 30,
       "endOffset": 39,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=30"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=30"
      },
      {
       "@type": "Clip",
       "name": "מבנה הפרק",
       "startOffset": 39,
       "endOffset": 54,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=39"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=39"
      },
      {
       "@type": "Clip",
       "name": "קו שדה על התשריט",
       "startOffset": 54,
       "endOffset": 63,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=54"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=54"
      },
      {
       "@type": "Clip",
       "name": "ניסוח הוראות תוכנית",
       "startOffset": 63,
       "endOffset": 75,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=63"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=63"
      },
      {
       "@type": "Clip",
       "name": "מענה להערות",
       "startOffset": 75,
       "endOffset": 88,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/taba-radiation-annex.html?t=75"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/taba-radiation-annex.html?t=75"
      }
     ]
    }
@@ -503,21 +503,21 @@
     "name": "איך מתבצעת מדידת קרינה: מכשור לתדר נמוך ולתדרי רדיו",
     "description": "דרישות התקנות למכשירי מדידה, מד שדה מגנטי תלת צירי ורשם נתונים, מכשיר רחב סרט ומכשיר בררני, כיול ושגרת עבודה בשטח.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M30S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נכיר את המכשירים שבהם מודדים קרינה בלתי מייננת. נעבור על דרישות התקנות, על מכשירים לתדר נמוך ולתדרי רדיו, על כיול ועל שגרת עבודה. התקנות דורשות מכשירים שעומדים בתקנים שנקבעו, וכיול במעבדה מוסמכת לפי איזו שבע עשרה אלף עשרים וחמש. בתדר נמוך עובדים עם מד שדה מגנטי תלת צירי. כך התוצאה לא תלויה בזווית שבה מחזיקים את המכשיר. רשם נתונים מודד לאורך שעות או ימים. הוא מראה את הממוצע היממתי ואת דפוס העומס של הרשת. בתדרי רדיו, מכשיר רחב סרט נותן תמונה כוללת. מכשיר בררני בתדר מפרק לפי מקורות, וזה נדרש כשמתקרבים לסף. כיול הוא השוואה לתקן ייחוס. בודקים שהמעבדה מוסמכת, ושתחום ההסמכה כולל את סוג המכשיר. לפני כל מדידה: בודקים כיול וסוללות, מבצעים בדיקת תקינות בשטח, ממתינים להתייצבות, ורושמים מיד. כל מדידה כוללת אי ודאות. כשהתוצאה קרובה לסף, מציגים אותה במפורש ושוקלים מדידה משלימה. לסיכום: מכשיר מתאים לתדר, כיול בתוקף, בדיקה בשטח ותיעוד מלא בדוח. תודה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -525,57 +525,57 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "דרישות התקנות וכיול",
       "startOffset": 12,
       "endOffset": 22,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "תדר נמוך (ELF)",
       "startOffset": 22,
       "endOffset": 39,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=22"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=22"
      },
      {
       "@type": "Clip",
       "name": "תדרי רדיו (RF)",
       "startOffset": 39,
       "endOffset": 49,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=39"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=39"
      },
      {
       "@type": "Clip",
       "name": "כיול",
       "startOffset": 49,
       "endOffset": 57,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=49"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=49"
      },
      {
       "@type": "Clip",
       "name": "שגרה לפני מדידה",
       "startOffset": 57,
       "endOffset": 67,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=57"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=57"
      },
      {
       "@type": "Clip",
       "name": "אי ודאות",
       "startOffset": 67,
       "endOffset": 89,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=67"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=67"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-measurement-instruments-elf-rf-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-measurement-instruments-elf-rf-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-measurement-instruments-elf-rf-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-measurement-instruments-elf-rf-1600.webp",
     "name": "המכשירים למדידת קרינה בלתי מייננת, לפי תחום התדרים",
     "caption": "המכשירים למדידת קרינה בלתי מייננת, לפי תחום התדרים.",
     "description": "ארבעה סוגי מכשירים: מד שדה מגנטי תלת צירי, רשם נתונים, מכשיר רחב סרט ומכשיר בררני בתדר, וכיול במעבדה מוסמכת",
@@ -589,15 +589,15 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-exposure-24-hour-time-profile-chart-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-exposure-24-hour-time-profile-chart-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-exposure-24-hour-time-profile-chart-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-exposure-24-hour-time-profile-chart-1600.webp",
     "name": "פרופיל זמן של שדה מגנטי בתדר רשת, מתוך דוח בדיקה",
     "caption": "פרופיל זמן של שדה מגנטי בתדר רשת, מתוך דוח בדיקה. הבדיקה מאפשרת לבחון ממוצע לאורך היממה ולהשוות להנחיות.",
     "description": "גרף חשיפה לשדה מגנטי לאורך 24 שעות, מתוך דוח בדיקה",
@@ -611,8 +611,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -623,21 +623,21 @@
     "name": "איך מתבצעת מדידת קרינה: מכשור לתדר נמוך ולתדרי רדיו",
     "description": "דרישות התקנות למכשירי מדידה, מד שדה מגנטי תלת צירי ורשם נתונים, מכשיר רחב סרט ומכשיר בררני, כיול ושגרת עבודה בשטח.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M30S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-measurement-elf-rf.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-measurement-elf-rf.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נכיר את המכשירים שבהם מודדים קרינה בלתי מייננת. נעבור על דרישות התקנות, על מכשירים לתדר נמוך ולתדרי רדיו, על כיול ועל שגרת עבודה. התקנות דורשות מכשירים שעומדים בתקנים שנקבעו, וכיול במעבדה מוסמכת לפי איזו שבע עשרה אלף עשרים וחמש. בתדר נמוך עובדים עם מד שדה מגנטי תלת צירי. כך התוצאה לא תלויה בזווית שבה מחזיקים את המכשיר. רשם נתונים מודד לאורך שעות או ימים. הוא מראה את הממוצע היממתי ואת דפוס העומס של הרשת. בתדרי רדיו, מכשיר רחב סרט נותן תמונה כוללת. מכשיר בררני בתדר מפרק לפי מקורות, וזה נדרש כשמתקרבים לסף. כיול הוא השוואה לתקן ייחוס. בודקים שהמעבדה מוסמכת, ושתחום ההסמכה כולל את סוג המכשיר. לפני כל מדידה: בודקים כיול וסוללות, מבצעים בדיקת תקינות בשטח, ממתינים להתייצבות, ורושמים מיד. כל מדידה כוללת אי ודאות. כשהתוצאה קרובה לסף, מציגים אותה במפורש ושוקלים מדידה משלימה. לסיכום: מכשיר מתאים לתדר, כיול בתוקף, בדיקה בשטח ותיעוד מלא בדוח. תודה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -645,57 +645,57 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "דרישות התקנות וכיול",
       "startOffset": 12,
       "endOffset": 22,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "תדר נמוך (ELF)",
       "startOffset": 22,
       "endOffset": 39,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=22"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=22"
      },
      {
       "@type": "Clip",
       "name": "תדרי רדיו (RF)",
       "startOffset": 39,
       "endOffset": 49,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=39"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=39"
      },
      {
       "@type": "Clip",
       "name": "כיול",
       "startOffset": 49,
       "endOffset": 57,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=49"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=49"
      },
      {
       "@type": "Clip",
       "name": "שגרה לפני מדידה",
       "startOffset": 57,
       "endOffset": 67,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=57"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=57"
      },
      {
       "@type": "Clip",
       "name": "אי ודאות",
       "startOffset": 67,
       "endOffset": 89,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-measurement-elf-rf.html?t=67"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-measurement-elf-rf.html?t=67"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-decay-with-distance-power-line-chart-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-decay-with-distance-power-line-chart-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-decay-with-distance-power-line-chart-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-decay-with-distance-power-line-chart-1600.webp",
     "name": "ירידת השדה המגנטי עם המרחק מהמקור, מתוך דוח בדיקה",
     "caption": "ירידת השדה המגנטי עם המרחק מהמקור, מתוך דוח בדיקה. הגרף מאפשר להעריך מרחק תכנוני ולהשוות להנחיות המשרד להגנת הסביבה.",
     "description": "גרף ירידת עוצמת השדה המגנטי ככל שמתרחקים מקו חשמל או מחדר שנאים",
@@ -709,8 +709,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -721,21 +721,21 @@
     "name": "מיגון מגנטי: העקרונות של פלדה, אלומיניום ושכבות",
     "description": "למה מיגון הוא אמצעי אחרון, שני המנגנונים של מיגון מגנטי, מהו מקדם מיגון ואיך בנוי מפרט שכבות.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M7S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נעמיק במיגון: הפיזיקה, החומרים, התכנון, הפיקוח והבדיקה. נזכור קודם שמיגון הוא אמצעי אחרון. לפניו בודקים הרחקה, סידור כבלים ותכנון פנים. יש שני מנגנונים. פלדה בעלת חדירות גבוהה מסיטה את השטף. אלומיניום ונחושת יוצרים זרמי ערבולת שמחלישים את השדה. בשילוב, האלומיניום פונה למקור ומגן על הפלדה מרוויה. מקדם המיגון הוא היחס בין השדה בלי מיגון לשדה עם מיגון. הוא לא קבוע: ליד השוליים הוא נמוך, ורחוק מהלוח הוא יורד. המפרטים שלנו מבוססים על שכבות: אלומיניום של כמה מילימטרים כלפי המקור, ומעליו שתיים או שלוש שכבות פלדה דקה, עם חפיפה וקיבוע צפוף. אבל כל פרויקט מחושב בנפרד. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -743,43 +743,43 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מיגון כאמצעי אחרון",
       "startOffset": 12,
       "endOffset": 21,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "שני מנגנונים",
       "startOffset": 21,
       "endOffset": 37,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=21"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=21"
      },
      {
       "@type": "Clip",
       "name": "מקדם המיגון",
       "startOffset": 37,
       "endOffset": 48,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=37"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=37"
      },
      {
       "@type": "Clip",
       "name": "מפרט שכבות",
       "startOffset": 48,
       "endOffset": 67,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=48"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=48"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-metal-plates-layers-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-metal-plates-layers-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-metal-plates-layers-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-metal-plates-layers-1600.webp",
     "name": "עקרון מפרט שכבות במיגון מגנטי",
     "caption": "עקרון מפרט שכבות במיגון מגנטי. המיגון חורג מעבר להיטל המקור, וכל פרויקט מחושב בנפרד.",
     "description": "חתך מיגון מגנטי: לוח מתח נמוך בתחתית, שכבת אלומיניום כלפי המקור ומעליה שכבות פלדה דקה, והדירה שמעל",
@@ -793,8 +793,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -805,21 +805,21 @@
     "name": "מיגון מגנטי: העקרונות של פלדה, אלומיניום ושכבות",
     "description": "למה מיגון הוא אמצעי אחרון, שני המנגנונים של מיגון מגנטי, מהו מקדם מיגון ואיך בנוי מפרט שכבות.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M7S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/magnetic-shielding-principles.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/magnetic-shielding-principles.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נעמיק במיגון: הפיזיקה, החומרים, התכנון, הפיקוח והבדיקה. נזכור קודם שמיגון הוא אמצעי אחרון. לפניו בודקים הרחקה, סידור כבלים ותכנון פנים. יש שני מנגנונים. פלדה בעלת חדירות גבוהה מסיטה את השטף. אלומיניום ונחושת יוצרים זרמי ערבולת שמחלישים את השדה. בשילוב, האלומיניום פונה למקור ומגן על הפלדה מרוויה. מקדם המיגון הוא היחס בין השדה בלי מיגון לשדה עם מיגון. הוא לא קבוע: ליד השוליים הוא נמוך, ורחוק מהלוח הוא יורד. המפרטים שלנו מבוססים על שכבות: אלומיניום של כמה מילימטרים כלפי המקור, ומעליו שתיים או שלוש שכבות פלדה דקה, עם חפיפה וקיבוע צפוף. אבל כל פרויקט מחושב בנפרד. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -827,43 +827,43 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 12,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מיגון כאמצעי אחרון",
       "startOffset": 12,
       "endOffset": 21,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=12"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=12"
      },
      {
       "@type": "Clip",
       "name": "שני מנגנונים",
       "startOffset": 21,
       "endOffset": 37,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=21"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=21"
      },
      {
       "@type": "Clip",
       "name": "מקדם המיגון",
       "startOffset": 37,
       "endOffset": 48,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=37"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=37"
      },
      {
       "@type": "Clip",
       "name": "מפרט שכבות",
       "startOffset": 48,
       "endOffset": 67,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/magnetic-shielding-principles.html?t=48"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/magnetic-shielding-principles.html?t=48"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-factor-definition-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-factor-definition-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-factor-definition-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-factor-definition-1600.webp",
     "name": "מקדם המיגון אינו קבוע: הוא נמוך יותר ליד השוליים ויורד גם רחוק מהלוח",
     "caption": "מקדם המיגון אינו קבוע: הוא נמוך יותר ליד השוליים ויורד גם רחוק מהלוח.",
     "description": "הגדרת מקדם מיגון: השדה בלי מיגון חלקי השדה עם מיגון",
@@ -877,8 +877,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -889,21 +889,21 @@
     "name": "סקר קרינה לפני רכישת דירה: מה מודדים ומה מקבלים",
     "description": "חדר שנאים בבניין או אנטנה ליד הבית? בסקר קרינה מודדים במקום את השדה המגנטי ואת הקרינה מאנטנות, ומשווים להנחיות המשרד להגנת הסביבה.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT28S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html",
     "inLanguage": "he",
     "transcript": "יש חדר שנאים בבניין, או אנטנה ליד הבית? טבעי לרצות לדעת. אני נועה, מקבוצת רזאור. בסקר קרינה מודדים במקום את השדה המגנטי מחדר שנאים וקווי מתח, ואת הקרינה מאנטנות. את התוצאות משווים לערכי הסף ולהנחיות המשרד להגנת הסביבה, ומקבלים דוח ברור, עם המלצות כשצריך. הסקרים בהובלת ד״ר לירן רז ומומחי החברה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -911,43 +911,43 @@
       "name": "חדר שנאים או אנטנה ליד הבית",
       "startOffset": 0,
       "endOffset": 7,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מה מודדים בסקר",
       "startOffset": 7,
       "endOffset": 13,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=7"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=7"
      },
      {
       "@type": "Clip",
       "name": "השוואה להנחיות ודוח",
       "startOffset": 13,
       "endOffset": 20,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=13"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=13"
      },
      {
       "@type": "Clip",
       "name": "מי מבצע",
       "startOffset": 20,
       "endOffset": 23,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=20"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=20"
      },
      {
       "@type": "Clip",
       "name": "פרטי קשר",
       "startOffset": 23,
       "endOffset": 27,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=23"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=23"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/apartment-purchase-radiation-checklist-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/apartment-purchase-radiation-checklist-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/apartment-purchase-radiation-checklist-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/apartment-purchase-radiation-checklist-1600.webp",
     "name": "מה כדאי לבדוק לפני רכישת דירה",
     "caption": "מה כדאי לבדוק לפני רכישת דירה. כל נכס נבדק לפי תנאי המקום.",
     "description": "רשימת בדיקה לפני רכישת דירה: חדר שנאים, ארון חשמל ופיר כבלים, קו מתח, אנטנת סלולר, ומדידה במקום עם דוח",
@@ -961,8 +961,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -973,21 +973,21 @@
     "name": "סקר קרינה לפני רכישת דירה: מה מודדים ומה מקבלים",
     "description": "חדר שנאים בבניין או אנטנה ליד הבית? בסקר קרינה מודדים במקום את השדה המגנטי ואת הקרינה מאנטנות, ומשווים להנחיות המשרד להגנת הסביבה.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT28S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/apartment-radiation-survey-before-purchase.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/apartment-radiation-survey-before-purchase.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html",
     "inLanguage": "he",
     "transcript": "יש חדר שנאים בבניין, או אנטנה ליד הבית? טבעי לרצות לדעת. אני נועה, מקבוצת רזאור. בסקר קרינה מודדים במקום את השדה המגנטי מחדר שנאים וקווי מתח, ואת הקרינה מאנטנות. את התוצאות משווים לערכי הסף ולהנחיות המשרד להגנת הסביבה, ומקבלים דוח ברור, עם המלצות כשצריך. הסקרים בהובלת ד״ר לירן רז ומומחי החברה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -995,43 +995,43 @@
       "name": "חדר שנאים או אנטנה ליד הבית",
       "startOffset": 0,
       "endOffset": 7,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "מה מודדים בסקר",
       "startOffset": 7,
       "endOffset": 13,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=7"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=7"
      },
      {
       "@type": "Clip",
       "name": "השוואה להנחיות ודוח",
       "startOffset": 13,
       "endOffset": 20,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=13"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=13"
      },
      {
       "@type": "Clip",
       "name": "מי מבצע",
       "startOffset": 20,
       "endOffset": 23,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=20"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=20"
      },
      {
       "@type": "Clip",
       "name": "פרטי קשר",
       "startOffset": 23,
       "endOffset": 27,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/apartment-radiation-survey-before-purchase.html?t=23"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/apartment-radiation-survey-before-purchase.html?t=23"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/sample-radiation-measurement-grid-map-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/sample-radiation-measurement-grid-map-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/sample-radiation-measurement-grid-map-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/sample-radiation-measurement-grid-map-1600.webp",
     "name": "מפת מדידה לדוגמה",
     "caption": "מפת מדידה לדוגמה. הצבעים יחסיים בלבד ואינם ערכי מדידה.",
     "description": "מפת מדידה לדוגמה: תוכנית דירה עם גריד נקודות מדידה בצבעים יחסיים, שמתחממים לכיוון הקיר המשותף עם חדר השנאים",
@@ -1045,15 +1045,15 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/apartment-radiation-measurement-tripod-illustration-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/apartment-radiation-measurement-tripod-illustration-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/apartment-radiation-measurement-tripod-illustration-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/apartment-radiation-measurement-tripod-illustration-1600.webp",
     "name": "מדידת קרינה בדירה",
     "caption": "מדידת קרינה בדירה. הגשש מוצב על חצובה, רחוק מהגוף וממתכת.",
     "description": "איור של סלון בדירה עם גשש מדידה על חצובה לא מתכתית ומכשיר מדידה ידני על השולחן",
@@ -1067,8 +1067,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1079,21 +1079,21 @@
     "name": "אנטנות סלולר: מה החוק וההנחיות אומרים",
     "description": "סוגי המשדרים, איך בנויה אלומה של אנטנת סקטור, סכום התרומות של כמה מקורות, הסף הסביבתי של המשרד להגנת הסביבה וחובת ההיתר.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M11S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html",
     "inLanguage": "he",
     "transcript": "בשטח נפגוש אתרי סלולר, שידורי רדיו וטלוויזיה, קישורי מיקרוגל, רשתות אלחוטיות ומכ\"ם. לכל אחד מאפייני שידור אחרים. אנטנת סקטור מרכזת את האנרגיה באלומה מוטה מעט כלפי מטה. מתחת לאנטנה הרמה בדרך כלל נמוכה. הבניינים שבכיוון האלומה, בגובה דומה, הם המקומות לבדוק. כשיש כמה מקורות, מחשבים לכל תדר את החלק היחסי מהסף ומחברים. אם הסכום קטן ממאה אחוז, הנקודה עומדת בסף. המשרד להגנת הסביבה קבע סף סביבתי: עשרה אחוזים מהסף הבריאותי בשהייה ממושכת, ושלושים אחוזים בשהייה רגעית. הקמה והפעלה של משדר מחייבות היתר. והמדידה נעשית רק על ידי בעל היתר למתן שירות בתחום התדרים המתאים. לסיכום: מזהים את המקור, בודקים כיוון וגובה של האלומות, מחברים את התרומות של כל המקורות, ומתעדים בדוח. תודה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -1101,50 +1101,50 @@
       "name": "סוגי משדרים",
       "startOffset": 0,
       "endOffset": 11,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "אלומה של אנטנת סקטור",
       "startOffset": 11,
       "endOffset": 25,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=11"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=11"
      },
      {
       "@type": "Clip",
       "name": "כמה מקורות יחד",
       "startOffset": 25,
       "endOffset": 36,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=25"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=25"
      },
      {
       "@type": "Clip",
       "name": "הסף הסביבתי",
       "startOffset": 36,
       "endOffset": 46,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=36"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=36"
      },
      {
       "@type": "Clip",
       "name": "היתר ומודד מוסמך",
       "startOffset": 46,
       "endOffset": 55,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=46"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=46"
      },
      {
       "@type": "Clip",
       "name": "סיכום",
       "startOffset": 55,
       "endOffset": 70,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=55"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=55"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/cellular-sector-antenna-beam-tilt-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/cellular-sector-antenna-beam-tilt-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/cellular-sector-antenna-beam-tilt-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/cellular-sector-antenna-beam-tilt-1600.webp",
     "name": "מתחת לאנטנה הרמה בדרך כלל נמוכה",
     "caption": "מתחת לאנטנה הרמה בדרך כלל נמוכה. הבניינים שבכיוון האלומה ובגובה דומה הם המקומות לבדוק.",
     "description": "אנטנת סקטור על גג בניין משדרת אלומה מוטה מעט כלפי מטה אל בניין סמוך שנמצא בגובה האלומה",
@@ -1158,8 +1158,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1170,21 +1170,21 @@
     "name": "אנטנות סלולר: מה החוק וההנחיות אומרים",
     "description": "סוגי המשדרים, איך בנויה אלומה של אנטנת סקטור, סכום התרומות של כמה מקורות, הסף הסביבתי של המשרד להגנת הסביבה וחובת ההיתר.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M11S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/cellular-antennas-law.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/cellular-antennas-law.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html",
     "inLanguage": "he",
     "transcript": "בשטח נפגוש אתרי סלולר, שידורי רדיו וטלוויזיה, קישורי מיקרוגל, רשתות אלחוטיות ומכ\"ם. לכל אחד מאפייני שידור אחרים. אנטנת סקטור מרכזת את האנרגיה באלומה מוטה מעט כלפי מטה. מתחת לאנטנה הרמה בדרך כלל נמוכה. הבניינים שבכיוון האלומה, בגובה דומה, הם המקומות לבדוק. כשיש כמה מקורות, מחשבים לכל תדר את החלק היחסי מהסף ומחברים. אם הסכום קטן ממאה אחוז, הנקודה עומדת בסף. המשרד להגנת הסביבה קבע סף סביבתי: עשרה אחוזים מהסף הבריאותי בשהייה ממושכת, ושלושים אחוזים בשהייה רגעית. הקמה והפעלה של משדר מחייבות היתר. והמדידה נעשית רק על ידי בעל היתר למתן שירות בתחום התדרים המתאים. לסיכום: מזהים את המקור, בודקים כיוון וגובה של האלומות, מחברים את התרומות של כל המקורות, ומתעדים בדוח. תודה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -1192,50 +1192,50 @@
       "name": "סוגי משדרים",
       "startOffset": 0,
       "endOffset": 11,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "אלומה של אנטנת סקטור",
       "startOffset": 11,
       "endOffset": 25,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=11"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=11"
      },
      {
       "@type": "Clip",
       "name": "כמה מקורות יחד",
       "startOffset": 25,
       "endOffset": 36,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=25"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=25"
      },
      {
       "@type": "Clip",
       "name": "הסף הסביבתי",
       "startOffset": 36,
       "endOffset": 46,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=36"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=36"
      },
      {
       "@type": "Clip",
       "name": "היתר ומודד מוסמך",
       "startOffset": 46,
       "endOffset": 55,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=46"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=46"
      },
      {
       "@type": "Clip",
       "name": "סיכום",
       "startOffset": 55,
       "endOffset": 70,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/cellular-antennas-law.html?t=55"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/cellular-antennas-law.html?t=55"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/rf-multiple-sources-summation-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/rf-multiple-sources-summation-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/rf-multiple-sources-summation-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/rf-multiple-sources-summation-1600.webp",
     "name": "כשכמה משדרים משפיעים על אותה נקודה, בודקים את סכום התרומות היחסיות",
     "caption": "כשכמה משדרים משפיעים על אותה נקודה, בודקים את סכום התרומות היחסיות.",
     "description": "נוסחת סכום היחסים לכמה משדרים: לכל תדר מחלקים את הערך שנמדד בסף ומחברים, והסכום צריך להיות קטן מ־1",
@@ -1249,8 +1249,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1261,21 +1261,21 @@
     "name": "חוות דעת מומחה בקרינה: מבנה, אי־תלות וחקירה נגדית",
     "description": "המסגרת המשפטית של חוות דעת מומחה בקרינה, המבנה שלה, ההבחנה בין עובדות להנחות, עקרון אי־התלות וההכנה לחקירה נגדית.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M29S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נלמד לכתוב חוות דעת מומחה בקרינה, מסמך שבית משפט או ועדת ערר צריכים להסתמך עליו. נכיר את המסגרת המשפטית, את מבנה חוות הדעת, את עקרון האי-תלות, ואת ההכנה לחקירה נגדית. חשוב לזכור שזה לא ייעוץ משפטי. שלושה מקורות: פקודת הראיות, שקובעת את נוסח ההצהרה, תקנות סדר הדין האזרחי, וחוק הקרינה, שדורש מדידה בידי בעל היתר ובאי-תלות. המבנה: פרטי המומחה, השאלות, המסמכים, העובדות, השיטה, התוצאות, הדיון והמסקנות, ובסוף הצהרה וחתימה. לפני הכול מבקשים שאלות בכתב. שאלה על רמת השדה היא בתחום שלנו. שאלה על בריאות או על ערך הדירה אינה בתחום שלנו. מבחינים בין עובדות שבדקנו, נתונים שנמסרו לנו, והנחות. בחקירה יחפשו בדיוק הנחה שהוצגה כעובדה. אי-תלות היא העיקרון החשוב ביותר. מציגים את כל התוצאות, השכר לא תלוי בתוצאה, ומגלים כל קשר קודם לצדדים. בחקירה נגדית שואלים על כיול, על יום המדידה, על נתוני הזרם ועל אי-הוודאות. עונים קצר, ומודים בטעות אם נמצאה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -1283,57 +1283,57 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 19,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "המסגרת המשפטית",
       "startOffset": 19,
       "endOffset": 31,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=19"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=19"
      },
      {
       "@type": "Clip",
       "name": "מבנה חוות הדעת",
       "startOffset": 31,
       "endOffset": 43,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=31"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=31"
      },
      {
       "@type": "Clip",
       "name": "שאלות בכתב",
       "startOffset": 43,
       "endOffset": 53,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=43"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=43"
      },
      {
       "@type": "Clip",
       "name": "עובדות, נתונים והנחות",
       "startOffset": 53,
       "endOffset": 63,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=53"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=53"
      },
      {
       "@type": "Clip",
       "name": "אי־תלות",
       "startOffset": 63,
       "endOffset": 74,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=63"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=63"
      },
      {
       "@type": "Clip",
       "name": "חקירה נגדית",
       "startOffset": 74,
       "endOffset": 88,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=74"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=74"
      }
     ]
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-expert-opinion-structure-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-expert-opinion-structure-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-expert-opinion-structure-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-expert-opinion-structure-1600.webp",
     "name": "המבנה של חוות דעת מומחה בקרינה שמוגשת לבית משפט או לוועדת ערר",
     "caption": "המבנה של חוות דעת מומחה בקרינה שמוגשת לבית משפט או לוועדת ערר.",
     "description": "שמונת חלקי חוות דעת מומחה בקרינה: פרטי המומחה, השאלות, המסמכים, העובדות, השיטה, התוצאות, הדיון והמסקנות, והצהרה וחתימה",
@@ -1347,8 +1347,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1359,21 +1359,21 @@
     "name": "חוות דעת מומחה בקרינה: מבנה, אי־תלות וחקירה נגדית",
     "description": "המסגרת המשפטית של חוות דעת מומחה בקרינה, המבנה שלה, ההבחנה בין עובדות להנחות, עקרון אי־התלות וההכנה לחקירה נגדית.",
     "thumbnailUrl": [
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion-poster.jpg",
-     "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion-poster.webp"
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion-poster.jpg",
+     "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion-poster.webp"
     ],
     "uploadDate": "2026-12-12T20:00:00+02:00",
     "duration": "PT1M29S",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/video/radiation-expert-opinion.mp4",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/video/radiation-expert-opinion.mp4",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html",
     "inLanguage": "he",
     "transcript": "שלום, אני נועה, מהנדסת ברזאור. היום נלמד לכתוב חוות דעת מומחה בקרינה, מסמך שבית משפט או ועדת ערר צריכים להסתמך עליו. נכיר את המסגרת המשפטית, את מבנה חוות הדעת, את עקרון האי-תלות, ואת ההכנה לחקירה נגדית. חשוב לזכור שזה לא ייעוץ משפטי. שלושה מקורות: פקודת הראיות, שקובעת את נוסח ההצהרה, תקנות סדר הדין האזרחי, וחוק הקרינה, שדורש מדידה בידי בעל היתר ובאי-תלות. המבנה: פרטי המומחה, השאלות, המסמכים, העובדות, השיטה, התוצאות, הדיון והמסקנות, ובסוף הצהרה וחתימה. לפני הכול מבקשים שאלות בכתב. שאלה על רמת השדה היא בתחום שלנו. שאלה על בריאות או על ערך הדירה אינה בתחום שלנו. מבחינים בין עובדות שבדקנו, נתונים שנמסרו לנו, והנחות. בחקירה יחפשו בדיוק הנחה שהוצגה כעובדה. אי-תלות היא העיקרון החשוב ביותר. מציגים את כל התוצאות, השכר לא תלוי בתוצאה, ומגלים כל קשר קודם לצדדים. בחקירה נגדית שואלים על כיול, על יום המדידה, על נתוני הזרם ועל אי-הוודאות. עונים קצר, ומודים בטעות אם נמצאה. ד״ר לירן רז, רזאור הנדסה וייעוץ. טלפון 03-6022210, באתר razore.co.il.",
     "isFamilyFriendly": true,
     "publisher": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "creator": {
-     "@id": "https://liranraz99-netizen.github.io/razore-radiation-pro/#org"
+     "@id": "https://xn--8dbjv0af.xn--4dbrk0ce/#org"
     },
     "hasPart": [
      {
@@ -1381,49 +1381,49 @@
       "name": "פתיחה",
       "startOffset": 0,
       "endOffset": 19,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=0"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=0"
      },
      {
       "@type": "Clip",
       "name": "המסגרת המשפטית",
       "startOffset": 19,
       "endOffset": 31,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=19"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=19"
      },
      {
       "@type": "Clip",
       "name": "מבנה חוות הדעת",
       "startOffset": 31,
       "endOffset": 43,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=31"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=31"
      },
      {
       "@type": "Clip",
       "name": "שאלות בכתב",
       "startOffset": 43,
       "endOffset": 53,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=43"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=43"
      },
      {
       "@type": "Clip",
       "name": "עובדות, נתונים והנחות",
       "startOffset": 53,
       "endOffset": 63,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=53"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=53"
      },
      {
       "@type": "Clip",
       "name": "אי־תלות",
       "startOffset": 63,
       "endOffset": 74,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=63"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=63"
      },
      {
       "@type": "Clip",
       "name": "חקירה נגדית",
       "startOffset": 74,
       "endOffset": 88,
-      "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/videos/radiation-expert-opinion.html?t=74"
+      "url": "https://xn--8dbjv0af.xn--4dbrk0ce/videos/radiation-expert-opinion.html?t=74"
      }
     ]
    }
@@ -1432,8 +1432,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/non-ionizing-radiation-spectrum-elf-rf-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/non-ionizing-radiation-spectrum-elf-rf-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/non-ionizing-radiation-spectrum-elf-rf-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/non-ionizing-radiation-spectrum-elf-rf-1600.webp",
     "name": "התחום שנבדק בסקר קרינה: תדר נמוך ממתקני חשמל ותדרי רדיו ממשדרים",
     "caption": "התחום שנבדק בסקר קרינה: תדר נמוך ממתקני חשמל ותדרי רדיו ממשדרים.",
     "description": "ספקטרום התדרים: רשת החשמל, רדיו, טלוויזיה, סלולר, Wi‑Fi ומיקרוגל בתחום הקרינה הבלתי מייננת, ובנפרד אור נראה וקרינה מייננת",
@@ -1447,8 +1447,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1456,8 +1456,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/power-grid-voltage-levels-current-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/power-grid-voltage-levels-current-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/power-grid-voltage-levels-current-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/power-grid-voltage-levels-current-1600.webp",
     "name": "השדה המגנטי תלוי בזרם",
     "caption": "השדה המגנטי תלוי בזרם. לכן גם כבל מתח נמוך של בניין גדול יכול ליצור שדה משמעותי.",
     "description": "שרשרת רשת החשמל ממתח על דרך מתח עליון, מתח גבוה ומתח נמוך ועד הלוח בדירה, עם חץ שמראה שהמתח יורד והזרם עולה",
@@ -1471,8 +1471,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1480,8 +1480,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/transformer-room-location-priority-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/transformer-room-location-priority-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/transformer-room-location-priority-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/transformer-room-location-priority-1600.webp",
     "name": "סדר העדיפויות למיקום חדר שנאים לפי ההנחיות של חברת החשמל",
     "caption": "סדר העדיפויות למיקום חדר שנאים לפי ההנחיות של חברת החשמל. הנוסח המחייב בהנחיות העדכניות.",
     "description": "סדר העדיפויות למיקום חדר שנאים: ביתן נפרד ומרוחק, אחריו ביתן צמוד, ולבסוף חדר בתוך המבנה בלי קירות משותפים עם חדרים מאוכלסים",
@@ -1495,8 +1495,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1504,8 +1504,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/elf-magnetic-field-measurement-procedure-steps-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/elf-magnetic-field-measurement-procedure-steps-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/elf-magnetic-field-measurement-procedure-steps-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/elf-magnetic-field-measurement-procedure-steps-1600.webp",
     "name": "שלבי העבודה במדידת שדה מגנטי לפי נוהל המשרד להגנת הסביבה לתדר נמוך",
     "caption": "שלבי העבודה במדידת שדה מגנטי לפי נוהל המשרד להגנת הסביבה לתדר נמוך.",
     "description": "שישה שלבים במדידת שדה מגנטי: זיהוי מקורות, סריקה בערך רגעי, מדידה בגובה ובמרחק לפי הנוהל, רישום אחרי התייצבות, נרמול לעומס מרבי ודוח",
@@ -1519,15 +1519,15 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/engineer-measuring-electrical-cabinet-illustration-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/engineer-measuring-electrical-cabinet-illustration-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/engineer-measuring-electrical-cabinet-illustration-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/engineer-measuring-electrical-cabinet-illustration-1600.webp",
     "name": "מדידת שדה מגנטי ליד ארון חשמל ופיר כבלים במסדרון בניין",
     "caption": "מדידת שדה מגנטי ליד ארון חשמל ופיר כבלים במסדרון בניין.",
     "description": "איור של מהנדס במבט מאחור, עם קסדה לבנה, מודד שדה מגנטי ליד ארון חשמל פתוח במסדרון בניין",
@@ -1541,8 +1541,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1550,8 +1550,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-mechanisms-steel-aluminum-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-mechanisms-steel-aluminum-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-mechanisms-steel-aluminum-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-mechanisms-steel-aluminum-1600.webp",
     "name": "שני המנגנונים של מיגון מגנטי",
     "caption": "שני המנגנונים של מיגון מגנטי. בשילוב, האלומיניום פונה למקור ומגן על הפלדה מרוויה.",
     "description": "השוואה בין שני מנגנוני מיגון: פלדה מסיטה את קווי השטף, ואלומיניום יוצר זרמי ערבולת שמחלישים את השדה",
@@ -1565,8 +1565,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1574,8 +1574,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/overhead-line-vs-underground-cable-field-profile-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/overhead-line-vs-underground-cable-field-profile-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/overhead-line-vs-underground-cable-field-profile-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/overhead-line-vs-underground-cable-field-profile-1600.webp",
     "name": "לכל מקור חתימה משלו: קו עילי משפיע למרחק גדול, וכבל תת־קרקעי חזק מעליו ונחלש מהר בצדדים",
     "caption": "לכל מקור חתימה משלו: קו עילי משפיע למרחק גדול, וכבל תת־קרקעי חזק מעליו ונחלש מהר בצדדים.",
     "description": "שתי עקומות של שדה מגנטי לרוחב: קו עילי עם עקומה רחבה, וכבל תת־קרקעי עם שיא חד מעליו וירידה מהירה בצדדים",
@@ -1589,8 +1589,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1598,8 +1598,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/in-building-electrical-infrastructure-placement-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/in-building-electrical-infrastructure-placement-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/in-building-electrical-infrastructure-placement-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/in-building-electrical-infrastructure-placement-1600.webp",
     "name": "ארונות אבטחה וכבלי הזנה לא יותקנו מתחת לחדרי מגורים",
     "caption": "ארונות אבטחה וכבלי הזנה לא יותקנו מתחת לחדרי מגורים.",
     "description": "חתך בניין עם פיר כבלים, פסי צבירה וארון אבטחה בצד המבנה, וחדרי מגורים שלא נמצאים מעליהם",
@@ -1613,8 +1613,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1622,8 +1622,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-report-by-project-stage-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/radiation-report-by-project-stage-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-report-by-project-stage-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/radiation-report-by-project-stage-1600.webp",
     "name": "איזה דוח קרינה בכל שלב",
     "caption": "איזה דוח קרינה בכל שלב. הדרישה המדויקת נקבעת בתנאי התוכנית וההיתר.",
     "description": "טבלה: איזה מסמך קרינה נדרש בדרך כלל בכל שלב, מתב״ע והיתר בנייה ועד טופס 4, רכישת דירה ומחלוקת",
@@ -1637,8 +1637,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1646,8 +1646,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/net-current-grounding-magnetic-field-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/net-current-grounding-magnetic-field-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/net-current-grounding-magnetic-field-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/net-current-grounding-magnetic-field-1600.webp",
     "name": "זרם נטו הוא מקור שדה שקל לפספס",
     "caption": "זרם נטו הוא מקור שדה שקל לפספס. הפתרון הוא תיקון ההארקה, לא מיגון.",
     "description": "זרם נטו: חלק מהזרם חוזר דרך צנרת מתכת במקום דרך מוליך האפס, ויוצר שדה מגנטי לא מקוזז",
@@ -1661,15 +1661,15 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    },
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-load-normalization-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-field-load-normalization-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-load-normalization-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-field-load-normalization-1600.webp",
     "name": "כשלא מודדים בעומס מרבי, מנרמלים את התוצאה",
     "caption": "כשלא מודדים בעומס מרבי, מנרמלים את התוצאה. העקומה להמחשה בלבד.",
     "description": "עקומת זרם לאורך היממה עם נקודת מדידה בעומס חלקי וקו עומס מרבי, להמחשת נרמול התוצאה",
@@ -1683,8 +1683,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1692,8 +1692,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/precautionary-principle-design-hierarchy-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/precautionary-principle-design-hierarchy-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/precautionary-principle-design-hierarchy-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/precautionary-principle-design-hierarchy-1600.webp",
     "name": "עקרון הזהירות המונעת בתכנון: קודם מרחיקים, אחר כך מסדרים, ורק בסוף ממגנים",
     "caption": "עקרון הזהירות המונעת בתכנון: קודם מרחיקים, אחר כך מסדרים, ורק בסוף ממגנים.",
     "description": "פירמידה של סדר הפעולות בתכנון: חלופה תכנונית שמרחיקה את המקור, סידור כבלים ותכנון פנים, ומיגון כאמצעי אחרון",
@@ -1707,8 +1707,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1716,8 +1716,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-supervision-hold-points-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/magnetic-shielding-supervision-hold-points-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-supervision-hold-points-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/magnetic-shielding-supervision-hold-points-1600.webp",
     "name": "נקודות העצירה בפיקוח על התקנת מיגון מגנטי",
     "caption": "נקודות העצירה בפיקוח על התקנת מיגון מגנטי. כל נקודה מתועדת בצילום.",
     "description": "ציר של חמש נקודות עצירה בפיקוח על מיגון: קבלת חומרים, כל שכבה, פתחים ופינות, סיום לפני כיסוי ובדיקת קבלה",
@@ -1731,8 +1731,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ],
@@ -1740,8 +1740,8 @@
    {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    "contentUrl": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/rooftop-cellular-antennas-city-illustration-1600.webp",
-    "url": "https://liranraz99-netizen.github.io/razore-radiation-pro/assets/media/img/rooftop-cellular-antennas-city-illustration-1600.webp",
+    "contentUrl": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/rooftop-cellular-antennas-city-illustration-1600.webp",
+    "url": "https://xn--8dbjv0af.xn--4dbrk0ce/assets/media/img/rooftop-cellular-antennas-city-illustration-1600.webp",
     "name": "אתר סלולר על גג",
     "caption": "אתר סלולר על גג. האלומה של אנטנת סקטור מוטה מעט כלפי מטה.",
     "description": "איור של גגות בניינים בעיר ים־תיכונית, ועל אחד הגגות תורן עם שלוש אנטנות סקטור",
@@ -1755,8 +1755,8 @@
     },
     "creditText": "רזאור הנדסה וייעוץ · ד״ר לירן רז",
     "copyrightNotice": "© 2026 קבוצת רזאור · ויטל הררי",
-    "license": "https://liranraz99-netizen.github.io/razore-radiation-pro/terms.html#image-license",
-    "acquireLicensePage": "https://liranraz99-netizen.github.io/razore-radiation-pro/contact.html",
+    "license": "https://xn--8dbjv0af.xn--4dbrk0ce/terms.html#image-license",
+    "acquireLicensePage": "https://xn--8dbjv0af.xn--4dbrk0ce/contact.html",
     "isAccessibleForFree": true
    }
   ]

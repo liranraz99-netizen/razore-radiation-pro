@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/video-sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-radiation-pro/image-sitemap.xml
+Sitemap: https://xn--8dbjv0af.xn--4dbrk0ce/sitemap.xml
+Sitemap: https://xn--8dbjv0af.xn--4dbrk0ce/video-sitemap.xml
+Sitemap: https://xn--8dbjv0af.xn--4dbrk0ce/image-sitemap.xml
