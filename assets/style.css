@@ -404,3 +404,5 @@ table caption{caption-side:top;text-align:start;font-weight:600;padding:.4rem 0}
 .aud-line{margin:.8rem 0 .2rem;font-weight:600;color:var(--brand-700)}
 .trust-line{margin:0;font-size:.92rem;color:var(--muted)}
 .page-hero .hero-art{width:100%}.hero-art svg,.figure svg{width:100%;height:auto;display:block}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
